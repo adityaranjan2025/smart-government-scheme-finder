@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Government Schemes | Smart Government Scheme Finder</title>
+
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/schemes.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Shared Navbar -->
+    <div id="navbar"></div>
+    <div id="navbar"></div>
+
+    <!-- ================= PAGE HERO ================= -->
+    <section class="schemes-hero">
+        <div class="schemes-hero-container">
+
+            <div class="breadcrumb">
+                <a href="index.html">
+                    <span class="breadcrumb-home">⌂</span> Home
+                </a>
+                <span class="breadcrumb-separator">›</span>
+                <strong>Schemes</strong>
+            </div>
+
+            <div class="schemes-hero-content">
+                <div>
+                    <h1>Government <span>Schemes</span></h1>
+                    <p>
+                        Explore a wide range of government schemes and find the right support for you.
+                    </p>
+                </div>
+
+                <div class="verified-card">
+                    <div class="verified-icon">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M12 3L19 6V11.5C19 16 16 19.5 12 21C8 19.5 5 16 5 11.5V6L12 3Z"
+                                  stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                            <path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <strong>Verified Information</strong>
+                        <span>Links to official government portals and resources.</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main class="schemes-main">
+
+        <div class="schemes-layout">
+
+            <!-- ============ FILTER SIDEBAR ============ -->
+            <aside class="filter-sidebar" id="filterSidebar">
+
+                <div class="filter-header">
+                    <h2>Filters</h2>
+                    <button id="resetFilters" class="reset-filters">Reset All ↻</button>
+                </div>
+
+                <!-- Search -->
+                <div class="filter-section">
+                    <h3>SEARCH SCHEMES</h3>
+
+                    <div class="filter-search">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"/>
+                            <path d="M16 16L21 21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                        </svg>
+
+                        <input
+                            type="search"
+                            id="filterSearch"
+                            placeholder="Search by scheme name, keyword..."
+                        >
+                    </div>
+                </div>
+
+                <!-- Categories -->
+                <div class="filter-section">
+                    <div class="filter-section-title">
+                        <h3>Categories</h3>
+                    </div>
+
+                    <label class="filter-option">
+                        <input type="checkbox" class="category-filter" value="all" checked>
+                        <span class="custom-checkbox"></span>
+                        <span class="filter-label">All Categories</span>
+                        <span class="filter-count green-count">500+</span>
+                    </label>
+
+                    <label class="filter-option">
+                        <input type="checkbox" class="category-filter" value="Students">
+                        <span class="custom-checkbox"></span>
+                        <span class="filter-label">Students</span>
+                        <span class="filter-count">120+</span>
+                    </label>
+
+                    <label class="filter-option">
+                        <input type="checkbox" class="category-filter" value="Farmers">
+                        <span class="custom-checkbox"></span>
+                        <span class="filter-label">Farmers</span>
+                        <span class="filter-count">95+</span>
+                    </label>
+
+                    <label class="filter-option">
+                        <input type="checkbox" class="category-filter" value="Women">
+                        <span class="custom-checkbox"></span>
+                        <span class="filter-label">Women</span>
+                        <span class="filter-count">80+</span>
+                    </label>
+
+                    <label class="filter-option">
+                        <input type="checkbox" class="category-filter" value="Business">
+                        <span class="custom-checkbox"></span>
+                        <span class="filter-label">Business</span>
+                        <span class="filter-count">70+</span>
+                    </label>
+
+                    <label class="filter-option">
+                        <input type="checkbox" class="category-filter" value="Healthcare">
+                        <span class="custom-checkbox"></span>
+                        <span class="filter-label">Healthcare</span>
+                        <span class="filter-count">60+</span>
+                    </label>
+
+                    <label class="filter-option">
+                        <input type="checkbox" class="category-filter" value="Senior Citizens">
+                        <span class="custom-checkbox"></span>
+                        <span class="filter-label">Senior Citizens</span>
+                        <span class="filter-count">40+</span>
+                    </label>
+                </div>
+
+                <!-- Eligibility -->
+                <div class="filter-section">
+                    <h3>Eligibility</h3>
+
+                    <select id="ageFilter" class="filter-select">
+                        <option value="">Select Age Group</option>
+                        <option value="0-18">Below 18</option>
+                        <option value="18-25">18 – 25 years</option>
+                        <option value="26-40">26 – 40 years</option>
+                        <option value="41-60">41 – 60 years</option>
+                        <option value="60+">Above 60 years</option>
+                    </select>
+
+                    <select id="genderFilter" class="filter-select">
+                        <option value="">Select Gender</option>
+                        <option value="All">All</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                    </select>
+
+                    <select id="stateFilter" class="filter-select">
+                        <option value="">Select State</option>
+                        <option value="All India">All India</option>
+                        <option value="Bihar">Bihar</option>
+                        <option value="Punjab">Punjab</option>
+                        <option value="Uttar Pradesh">Uttar Pradesh</option>
+                        <option value="Maharashtra">Maharashtra</option>
+                        <option value="Delhi">Delhi</option>
+                    </select>
+
+                    <select id="occupationFilter" class="filter-select">
+                        <option value="">Select Occupation</option>
+                        <option value="Student">Student</option>
+                        <option value="Farmer">Farmer</option>
+                        <option value="Business">Business</option>
+                        <option value="Worker">Worker</option>
+                        <option value="Women">Women</option>
+                        <option value="Senior Citizen">Senior Citizen</option>
+                    </select>
+
+                    <select id="incomeFilter" class="filter-select">
+                        <option value="">Select Income Range</option>
+                        <option value="0-100000">Below ₹1 lakh</option>
+                        <option value="100000-250000">₹1 – 2.5 lakh</option>
+                        <option value="250000-500000">₹2.5 – 5 lakh</option>
+                        <option value="500000+">Above ₹5 lakh</option>
+                    </select>
+                </div>
+
+                <!-- Scheme type -->
+                <div class="filter-section scheme-type-section">
+                    <h3>Scheme Type</h3>
+
+                    <label class="filter-option">
+                        <input type="checkbox" class="type-filter" value="Scholarship">
+                        <span class="custom-checkbox"></span>
+                        <span class="filter-label">Scholarship / Education</span>
+                    </label>
+
+                    <label class="filter-option">
+                        <input type="checkbox" class="type-filter" value="Financial Assistance">
+                        <span class="custom-checkbox"></span>
+                        <span class="filter-label">Financial Assistance</span>
+                    </label>
+
+                    <label class="filter-option">
+                        <input type="checkbox" class="type-filter" value="Loan">
+                        <span class="custom-checkbox"></span>
+                        <span class="filter-label">Loan / Credit Support</span>
+                    </label>
+
+                    <label class="filter-option">
+                        <input type="checkbox" class="type-filter" value="Insurance">
+                        <span class="custom-checkbox"></span>
+                        <span class="filter-label">Insurance</span>
+                    </label>
+
+                    <label class="filter-option">
+                        <input type="checkbox" class="type-filter" value="Subsidy">
+                        <span class="custom-checkbox"></span>
+                        <span class="filter-label">Subsidy</span>
+                    </label>
+
+                    <label class="filter-option">
+                        <input type="checkbox" class="type-filter" value="Skill Development">
+                        <span class="custom-checkbox"></span>
+                        <span class="filter-label">Skill Development</span>
+                    </label>
+
+                    <div id="extraTypes" class="extra-types hidden">
+                        <label class="filter-option">
+                            <input type="checkbox" class="type-filter" value="Pension">
+                            <span class="custom-checkbox"></span>
+                            <span class="filter-label">Pension</span>
+                        </label>
+
+                        <label class="filter-option">
+                            <input type="checkbox" class="type-filter" value="Healthcare">
+                            <span class="custom-checkbox"></span>
+                            <span class="filter-label">Healthcare</span>
+                        </label>
+
+                        <label class="filter-option">
+                            <input type="checkbox" class="type-filter" value="Employment">
+                            <span class="custom-checkbox"></span>
+                            <span class="filter-label">Employment</span>
+                        </label>
+                    </div>
+
+                    <button id="showMoreTypes" class="show-more-btn">
+                        Show More <span>⌄</span>
+                    </button>
+                </div>
+
+            </aside>
+
+            <!-- ============ SCHEMES CONTENT ============ -->
+            <section class="scheme-results">
+
+                <!-- Toolbar -->
+                <div class="results-toolbar">
+
+                    <div class="results-count" id="resultsCount">
+                        Showing <strong>1 – 12</strong> of <strong>500+</strong> schemes
+                    </div>
+
+                    <div class="results-toolbar-actions">
+
+                        <label for="sortSelect">Sort by:</label>
+
+                        <select id="sortSelect">
+                            <option value="popular">Most Popular</option>
+                            <option value="az">Name (A–Z)</option>
+                            <option value="za">Name (Z–A)</option>
+                        </select>
+
+                        <div class="view-toggle">
+                            <button class="view-btn active" id="gridViewBtn" aria-label="Grid view" title="Grid view">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <rect x="4" y="4" width="6" height="6" rx="1" stroke="currentColor" stroke-width="1.7"/>
+                                    <rect x="14" y="4" width="6" height="6" rx="1" stroke="currentColor" stroke-width="1.7"/>
+                                    <rect x="4" y="14" width="6" height="6" rx="1" stroke="currentColor" stroke-width="1.7"/>
+                                    <rect x="14" y="14" width="6" height="6" rx="1" stroke="currentColor" stroke-width="1.7"/>
+                                </svg>
+                            </button>
+
+                            <button class="view-btn" id="listViewBtn" aria-label="List view" title="List view">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M9 5H20M9 12H20M9 19H20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                                    <rect x="3" y="3.5" width="3" height="3" rx="0.5" stroke="currentColor" stroke-width="1.5"/>
+                                    <rect x="3" y="10.5" width="3" height="3" rx="0.5" stroke="currentColor" stroke-width="1.5"/>
+                                    <rect x="3" y="17.5" width="3" height="3" rx="0.5" stroke="currentColor" stroke-width="1.5"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Scheme cards are rendered from JS -->
+                <div class="scheme-results-grid" id="schemeGrid"></div>
+
+                <!-- Empty State -->
+                <div class="no-results hidden" id="noResults">
+                    <div class="no-results-icon">⌕</div>
+                    <h3>No schemes found</h3>
+                    <p>Try changing your filters or search with another keyword.</p>
+                    <button id="emptyResetBtn">Clear Filters</button>
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination" id="pagination"></div>
+
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="schemes-footer">
+        <div class="schemes-footer-container">
+            <div>
+                <strong>Smart Government Scheme Finder</strong>
+                <span> • </span>
+                Empowering citizens with easy access to official initiatives
+            </div>
+            <p>© 2025 Smart Scheme Finder Portal. All rights reserved.</p>
+        </div>
+    </footer>
+
+   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/navbar.js"></script>
+<script src="../js/supabase.js"></script>
+<script src="../js/schemes.js"></script>
+
+</body>
+</html>

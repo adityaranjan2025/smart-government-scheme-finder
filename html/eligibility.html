@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eligibility Checker | Smart Government Scheme Finder</title>
+
+  <link rel="stylesheet" href="../css/navbar.css">
+  <link rel="stylesheet" href="../css/eligibility.css">
+</head>
+<body>
+
+  <!-- Shared Navbar -->
+  <div id="navbar-container"></div>
+  <div id="navbar"></div>
+
+  <!-- Hero -->
+  <section class="eligibility-hero">
+    <div class="eligibility-hero-content">
+      <div class="hero-badge">
+        <span>⚙</span> STEP-BY-STEP GUIDANCE
+      </div>
+
+      <h1>Check Your <span>Eligibility</span></h1>
+
+      <p>
+        Answer a few simple questions and discover government schemes
+        that may be right for you.
+      </p>
+
+      <div class="hero-features">
+        <span>♙ Personalized results</span>
+        <span>✓ 100% Free to use</span>
+        <span>▣ Based on official guidelines</span>
+      </div>
+    </div>
+
+    <div class="hero-floating-card">
+      <div class="floating-icon">☼</div>
+      <div>
+        <strong>Not sure?</strong>
+        <p>Get personalized scheme recommendations in minutes!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main -->
+  <main class="eligibility-layout">
+
+    <!-- Left Sidebar -->
+    <aside class="eligibility-sidebar">
+
+      <div class="sidebar-panel steps-panel">
+        <h3>Eligibility Checker</h3>
+        <p class="sidebar-description">
+          Complete your profile to find matching schemes.
+        </p>
+
+        <div class="step-list">
+          <div class="step-item active" data-sidebar-step="1">
+            <div class="step-number">1</div>
+            <div>
+              <strong>Personal Details</strong>
+              <small>Age, gender and location</small>
+            </div>
+          </div>
+
+          <div class="step-item" data-sidebar-step="2">
+            <div class="step-number">2</div>
+            <div>
+              <strong>Income & Occupation</strong>
+              <small>Your financial profile</small>
+            </div>
+          </div>
+
+          <div class="step-item" data-sidebar-step="3">
+            <div class="step-number">3</div>
+            <div>
+              <strong>Interests</strong>
+              <small>Choose support you need</small>
+            </div>
+          </div>
+
+          <div class="step-item" data-sidebar-step="4">
+            <div class="step-number">4</div>
+            <div>
+              <strong>View Results</strong>
+              <small>Get personalized schemes</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar-panel privacy-panel">
+        <div class="privacy-icon">✓</div>
+        <div>
+          <strong>Your information is safe</strong>
+          <p>Your answers stay in this browser.</p>
+          <p>No account is required.</p>
+        </div>
+      </div>
+
+      <!-- Profile Summary -->
+      <div class="sidebar-panel profile-panel" id="profileSummary">
+        <div class="profile-heading">
+          <h3>♙ Your Profile Summary</h3>
+          <button id="editProfileBtn" type="button">✎ Edit</button>
+        </div>
+
+        <div class="profile-summary-list">
+          <div><span>♧ Age Group</span><strong id="summaryAge">18–25 years</strong></div>
+          <div><span>♙ Gender</span><strong id="summaryGender">Male</strong></div>
+          <div><span>⌖ State</span><strong id="summaryState">Bihar</strong></div>
+          <div><span>♧ Social Category</span><strong id="summarySocial">General</strong></div>
+          <div><span>₹ Annual Income</span><strong id="summaryIncome">Up to ₹2.5 lakh</strong></div>
+          <div><span>▣ Occupation</span><strong id="summaryOccupation">Student</strong></div>
+          <div><span>▦ Area</span><strong id="summaryArea">Urban</strong></div>
+          <div class="summary-interests">
+            <span>♧ Interested In</span>
+            <strong id="summaryInterests">
+              <span class="interest-chip">Education</span>
+              <span class="interest-chip">Employment</span>
+            </strong>
+          </div>
+        </div>
+      </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <div class="eligibility-main">
+
+      <!-- Form -->
+      <section class="checker-card">
+
+        <div class="checker-top">
+          <div>
+            <small id="stepLabel">Step 1 of 3</small>
+            <h2 id="stepTitle">Tell us about yourself</h2>
+            <p id="stepDescription">
+              This helps us find schemes relevant to you.
+            </p>
+          </div>
+
+          <div class="progress-wrapper">
+            <div class="progress-track">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <strong id="progressText">33% Complete</strong>
+          </div>
+        </div>
+
+        <!-- STEP 1 -->
+        <div class="form-step active" id="formStep1">
+
+          <div class="form-grid">
+
+            <div class="form-group">
+              <label for="ageGroup">Age group <span>*</span></label>
+              <select id="ageGroup" required>
+                <option value="">Select age group</option>
+                <option value="below18">Below 18 years</option>
+                <option value="18-25">18–25 years</option>
+                <option value="26-35">26–35 years</option>
+                <option value="36-45">36–45 years</option>
+                <option value="46-59">46–59 years</option>
+                <option value="60+">60 years and above</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="gender">Gender <span>*</span></label>
+              <select id="gender" required>
+                <option value="">Select gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+                <option value="Prefer not to say">Prefer not to say</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="state">State / Union Territory <span>*</span></label>
+              <select id="state" required>
+                <option value="">Select state</option>
+                <option>Andhra Pradesh</option>
+                <option>Arunachal Pradesh</option>
+                <option>Assam</option>
+                <option>Bihar</option>
+                <option>Chhattisgarh</option>
+                <option>Goa</option>
+                <option>Gujarat</option>
+                <option>Haryana</option>
+                <option>Himachal Pradesh</option>
+                <option>Jharkhand</option>
+                <option>Karnataka</option>
+                <option>Kerala</option>
+                <option>Madhya Pradesh</option>
+                <option>Maharashtra</option>
+                <option>Manipur</option>
+                <option>Meghalaya</option>
+                <option>Mizoram</option>
+                <option>Nagaland</option>
+                <option>Odisha</option>
+                <option>Punjab</option>
+                <option>Rajasthan</option>
+                <option>Sikkim</option>
+                <option>Tamil Nadu</option>
+                <option>Telangana</option>
+                <option>Tripura</option>
+                <option>Uttar Pradesh</option>
+                <option>Uttarakhand</option>
+                <option>West Bengal</option>
+                <option>Delhi</option>
+                <option>Jammu and Kashmir</option>
+                <option>Ladakh</option>
+                <option>Chandigarh</option>
+                <option>Puducherry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="socialCategory">Social category</label>
+              <select id="socialCategory">
+                <option value="Prefer not to specify">Prefer not to specify</option>
+                <option value="General">General</option>
+                <option value="OBC">OBC</option>
+                <option value="SC">SC</option>
+                <option value="ST">ST</option>
+                <option value="EWS">EWS</option>
+              </select>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="form-step" id="formStep2">
+
+          <div class="form-grid">
+
+            <div class="form-group">
+              <label for="income">Annual family income <span>*</span></label>
+              <select id="income" required>
+                <option value="">Select annual income</option>
+                <option value="below1">Below ₹1 lakh</option>
+                <option value="1-2.5">₹1 lakh – ₹2.5 lakh</option>
+                <option value="2.5-5">₹2.5 lakh – ₹5 lakh</option>
+                <option value="5-8">₹5 lakh – ₹8 lakh</option>
+                <option value="above8">Above ₹8 lakh</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="occupation">Occupation <span>*</span></label>
+              <select id="occupation" required>
+                <option value="">Select occupation</option>
+                <option value="Student">Student</option>
+                <option value="Farmer">Farmer</option>
+                <option value="Self Employed">Self Employed</option>
+                <option value="Business Owner">Business Owner</option>
+                <option value="Private Employee">Private Employee</option>
+                <option value="Government Employee">Government Employee</option>
+                <option value="Unemployed">Unemployed</option>
+                <option value="Homemaker">Homemaker</option>
+                <option value="Worker">Daily Wage Worker</option>
+                <option value="Senior Citizen">Senior Citizen</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="area">Area <span>*</span></label>
+              <select id="area" required>
+                <option value="">Select area</option>
+                <option value="Urban">Urban</option>
+                <option value="Rural">Rural</option>
+              </select>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="form-step" id="formStep3">
+
+          <div class="interest-heading">
+            <h3>What kind of support are you looking for?</h3>
+            <p>Select all the options that apply to you.</p>
+          </div>
+
+          <div class="interest-grid">
+
+            <label class="interest-option">
+              <input type="checkbox" name="interest" value="Education">
+              <span class="interest-icon">🎓</span>
+              <span>Education</span>
+            </label>
+
+            <label class="interest-option">
+              <input type="checkbox" name="interest" value="Employment">
+              <span class="interest-icon">💼</span>
+              <span>Employment</span>
+            </label>
+
+            <label class="interest-option">
+              <input type="checkbox" name="interest" value="Business">
+              <span class="interest-icon">📈</span>
+              <span>Business</span>
+            </label>
+
+            <label class="interest-option">
+              <input type="checkbox" name="interest" value="Healthcare">
+              <span class="interest-icon">🏥</span>
+              <span>Healthcare</span>
+            </label>
+
+            <label class="interest-option">
+              <input type="checkbox" name="interest" value="Housing">
+              <span class="interest-icon">🏠</span>
+              <span>Housing</span>
+            </label>
+
+            <label class="interest-option">
+              <input type="checkbox" name="interest" value="Agriculture">
+              <span class="interest-icon">🌾</span>
+              <span>Agriculture</span>
+            </label>
+
+            <label class="interest-option">
+              <input type="checkbox" name="interest" value="Women Welfare">
+              <span class="interest-icon">👩</span>
+              <span>Women Welfare</span>
+            </label>
+
+            <label class="interest-option">
+              <input type="checkbox" name="interest" value="Pension">
+              <span class="interest-icon">👴</span>
+              <span>Pension</span>
+            </label>
+
+          </div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="checker-actions">
+          <button class="back-btn" id="backBtn" type="button">← Back</button>
+          <button class="next-btn" id="nextBtn" type="button">Next Step →</button>
+        </div>
+
+      </section>
+
+      <!-- Results Banner -->
+      <section class="results-banner" id="resultsBanner">
+        <div class="results-banner-icon">🎉</div>
+
+        <div class="results-banner-content">
+          <h3>Here are your personalized results!</h3>
+          <p>
+            Based on your answers, we found
+            <strong id="resultCount">5 government schemes</strong>
+            that may match your profile.
+          </p>
+        </div>
+
+        <div class="results-banner-actions">
+          <button id="editAnswersBtn" class="edit-answers-btn" type="button">✎ Edit Answers</button>
+          <button id="restartBtn" class="restart-btn" type="button">⟳ Start Again</button>
+        </div>
+      </section>
+
+      <!-- Matching Schemes -->
+      <section class="matching-section" id="matchingSection">
+
+        <div class="matching-heading">
+          <h3>Matching Government Schemes (<span id="matchingCount">5</span>)</h3>
+
+          <div class="sort-control">
+            <label for="sortSchemes">Sort by</label>
+            <select id="sortSchemes">
+              <option value="relevance">Relevance</option>
+              <option value="name">Name</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="matching-grid" id="matchingGrid"></div>
+
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Scripts -->
+  <script src="../js/navbar.js"></script>
+  <script src="../js/eligibility.js"></script>
+
+</body>
+</html>

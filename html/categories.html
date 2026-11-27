@@ -1,0 +1,367 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories | Smart Government Scheme Finder</title>
+
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/categories.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- Shared Navbar -->
+    <div id="navbar-container"></div>
+    <div id="navbar"></div>
+<a href="/html/categories.html">Categories</a>
+    <!-- Categories Hero -->
+    <section class="category-hero">
+        <div class="category-hero-content">
+
+            <div class="breadcrumb">
+                <a href="../index.html"><i class="fa-solid fa-house"></i> Home</a>
+                <i class="fa-solid fa-chevron-right"></i>
+                <span>Categories</span>
+            </div>
+
+            <h1>Explore <span>Scheme Categories</span></h1>
+
+            <p>
+                Browse government schemes by category and find the right support
+                for your needs.
+            </p>
+
+            <div class="category-search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input
+                    type="text"
+                    id="categorySearch"
+                    placeholder="Search categories, e.g. students, farmers, women..."
+                >
+                <button id="searchCategoryBtn">
+                    Search <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="category-hero-stat">
+            <div class="stat-icon">
+                <i class="fa-solid fa-grip"></i>
+            </div>
+            <div>
+                <h2>500+</h2>
+                <p>Government Schemes<br>Across Categories</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Grid -->
+    <main class="categories-main">
+        <div class="categories-grid" id="categoriesGrid">
+
+            <!-- Students -->
+            <article class="category-card" data-category="students">
+                <img src="../assets/images/student.jpg" alt="Students studying"
+                     class="category-image">
+
+                <div class="category-icon blue">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+
+                <h3>Students</h3>
+                <p>Scholarships, education loans, skill development and more for a brighter future.</p>
+
+                <div class="category-bottom">
+                    <strong class="blue-text">120+ schemes</strong>
+                    <a href="schemes.html?category=Students" class="explore-btn blue-btn">
+                        Explore Schemes <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Farmers -->
+            <article class="category-card" data-category="farmers">
+                <img src="../assets/images/farmer.jpg" alt="Indian farmer"
+                     class="category-image">
+
+                <div class="category-icon green">
+                    <i class="fa-solid fa-seedling"></i>
+                </div>
+
+                <h3>Farmers</h3>
+                <p>Crop insurance, subsidies, income support and resources for farming communities.</p>
+
+                <div class="category-bottom">
+                    <strong class="green-text">95+ schemes</strong>
+                    <a href="schemes.html?category=Farmers" class="explore-btn green-btn">
+                        Explore Schemes <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Women -->
+            <article class="category-card" data-category="women">
+                <img src="../assets/images/women-savings.jpg" alt="Women empowerment"
+                     class="category-image">
+
+                <div class="category-icon pink">
+                    <i class="fa-solid fa-person"></i>
+                </div>
+
+                <h3>Women</h3>
+                <p>Financial support, safety, health, skill development and empowerment schemes.</p>
+
+                <div class="category-bottom">
+                    <strong class="pink-text">80+ schemes</strong>
+                    <a href="schemes.html?category=Women" class="explore-btn pink-btn">
+                        Explore Schemes <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Business -->
+            <article class="category-card" data-category="business">
+                <img src="../assets/images/business.jpg" alt="Small business owners"
+                     class="category-image">
+
+                <div class="category-icon purple">
+                    <i class="fa-solid fa-briefcase"></i>
+                </div>
+
+                <h3>Business</h3>
+                <p>Loans, credit support, startup schemes and entrepreneurship opportunities.</p>
+
+                <div class="category-bottom">
+                    <strong class="purple-text">70+ schemes</strong>
+                    <a href="schemes.html?category=Business" class="explore-btn purple-btn">
+                        Explore Schemes <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Healthcare -->
+            <article class="category-card" data-category="healthcare">
+                <img src="../assets/images/healthcare.jpg" alt="Healthcare services"
+                     class="category-image">
+
+                <div class="category-icon cyan">
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+
+                <h3>Healthcare</h3>
+                <p>Health insurance, medical treatment support and public health schemes.</p>
+
+                <div class="category-bottom">
+                    <strong class="cyan-text">60+ schemes</strong>
+                    <a href="schemes.html?category=Healthcare" class="explore-btn cyan-btn">
+                        Explore Schemes <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Senior Citizens -->
+            <article class="category-card" data-category="senior citizens">
+                <img src="../assets/images/pension.jpg" alt="Senior citizen"
+                     class="category-image">
+
+                <div class="category-icon orange">
+                    <i class="fa-solid fa-people-group"></i>
+                </div>
+
+                <h3>Senior Citizens</h3>
+                <p>Pension schemes, healthcare support, financial security and welfare programs.</p>
+
+                <div class="category-bottom">
+                    <strong class="orange-text">40+ schemes</strong>
+                    <a href="schemes.html?category=Senior Citizens" class="explore-btn orange-btn">
+                        Explore Schemes <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Youth & Skills -->
+            <article class="category-card" data-category="youth skills">
+                <img src="../assets/images/skill.jpg" alt="Youth skill training"
+                     class="category-image">
+
+                <div class="category-icon teal">
+                    <i class="fa-solid fa-arrow-trend-up"></i>
+                </div>
+
+                <h3>Youth &amp; Skills</h3>
+                <p>Skill development, employment opportunities and career growth schemes.</p>
+
+                <div class="category-bottom">
+                    <strong class="teal-text">65+ schemes</strong>
+                    <a href="schemes.html?category=Youth%20%26%20Skills" class="explore-btn teal-btn">
+                        Explore Schemes <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Housing -->
+            <article class="category-card" data-category="housing urban development">
+                <img src="../assets/images/housing.jpg" alt="Housing development"
+                     class="category-image">
+
+                <div class="category-icon red">
+                    <i class="fa-solid fa-house"></i>
+                </div>
+
+                <h3>Housing &amp; Urban Development</h3>
+                <p>Affordable housing, urban infrastructure and development schemes.</p>
+
+                <div class="category-bottom">
+                    <strong class="red-text">50+ schemes</strong>
+                    <a href="schemes.html?category=Housing" class="explore-btn red-btn">
+                        Explore Schemes <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Social Welfare -->
+            <article class="category-card" data-category="social welfare">
+                <img src="../assets/images/vendor.jpg" alt="Social welfare community"
+                     class="category-image">
+
+                <div class="category-icon violet">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+
+                <h3>Social Welfare</h3>
+                <p>Support for differently-abled individuals, weaker sections and social security schemes.</p>
+
+                <div class="category-bottom">
+                    <strong class="violet-text">45+ schemes</strong>
+                    <a href="schemes.html?category=Social Welfare" class="explore-btn violet-btn">
+                        Explore Schemes <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Environment -->
+            <article class="category-card" data-category="environment climate">
+                <img src="../assets/images/hero.png" alt="Environment and climate"
+                     class="category-image">
+
+                <div class="category-icon green">
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+
+                <h3>Environment &amp; Climate</h3>
+                <p>Conservation, renewable energy and climate resilience programs.</p>
+
+                <div class="category-bottom">
+                    <strong class="green-text">35+ schemes</strong>
+                    <a href="schemes.html?category=Environment" class="explore-btn green-btn">
+                        Explore Schemes <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Science -->
+            <article class="category-card" data-category="science innovation">
+                <img src="../assets/images/student.jpg" alt="Science innovation"
+                     class="category-image">
+
+                <div class="category-icon blue">
+                    <i class="fa-solid fa-flask"></i>
+                </div>
+
+                <h3>Science &amp; Innovation</h3>
+                <p>Research, innovation and technology development schemes.</p>
+
+                <div class="category-bottom">
+                    <strong class="blue-text">25+ schemes</strong>
+                    <a href="schemes.html?category=Science" class="explore-btn blue-btn">
+                        Explore Schemes <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Others -->
+            <article class="category-card" data-category="others">
+                <img src="../assets/images/stand-up.jpg" alt="Government initiatives"
+                     class="category-image">
+
+                <div class="category-icon slate">
+                    <i class="fa-solid fa-border-all"></i>
+                </div>
+
+                <h3>Others</h3>
+                <p>Discover more government schemes across various sectors and communities.</p>
+
+                <div class="category-bottom">
+                    <strong class="slate-text">30+ schemes</strong>
+                    <a href="schemes.html?category=Others" class="explore-btn slate-btn">
+                        Explore Schemes <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+        </div>
+
+        <!-- Bottom Section -->
+        <section class="category-bottom-section">
+
+            <div class="category-stat-box">
+                <div class="bottom-stat">
+                    <div class="bottom-stat-icon"><i class="fa-solid fa-dollar-sign"></i></div>
+                    <div>
+                        <h3>500+</h3>
+                        <p>Total Government Schemes</p>
+                    </div>
+                </div>
+
+                <div class="bottom-stat">
+                    <div class="bottom-stat-icon"><i class="fa-solid fa-users"></i></div>
+                    <div>
+                        <h3>10M+</h3>
+                        <p>People Benefited</p>
+                    </div>
+                </div>
+
+                <div class="bottom-stat">
+                    <div class="bottom-stat-icon"><i class="fa-solid fa-landmark"></i></div>
+                    <div>
+                        <h3>12</h3>
+                        <p>Major Categories</p>
+                    </div>
+                </div>
+
+                <div class="bottom-stat">
+                    <div class="bottom-stat-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div>
+                        <h3>100%</h3>
+                        <p>Verified Information</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="eligibility-promo">
+                <div class="promo-icon"><i class="fa-solid fa-lightbulb"></i></div>
+
+                <div class="promo-content">
+                    <h3>Not sure which category is right for you?</h3>
+                    <p>Try our Eligibility Checker to get personalized scheme recommendations.</p>
+                </div>
+
+                <a href="eligibility.html" class="eligibility-btn">
+                    Check Eligibility <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Shared Navbar Script -->
+    <script src="../js/navbar.js"></script>
+    <script src="../js/categories.js"></script>
+
+</body>
+</html>

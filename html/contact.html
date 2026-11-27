@@ -1,0 +1,420 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Smart Government Scheme Finder</title>
+
+  <link rel="stylesheet" href="../css/navbar.css">
+  <link rel="stylesheet" href="../css/contact.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div id="navbar-container"></div>
+  <div id="navbar"></div>
+
+  <!-- HERO -->
+  <section class="contact-hero">
+    <div class="contact-hero-inner">
+
+      <div class="contact-hero-content">
+        <div class="breadcrumb">
+          <a href="../index.html"><i class="fa-solid fa-house"></i> Home</a>
+          <i class="fa-solid fa-chevron-right"></i>
+          <span>Contact</span>
+        </div>
+
+        <h1>Contact <span>Us</span></h1>
+
+        <p>
+          We're here to help! Get in touch with us for any queries,
+          suggestions or support related to government schemes.
+        </p>
+
+        <div class="hero-badges">
+          <span><i class="fa-solid fa-clock"></i> Quick Response</span>
+          <span><i class="fa-solid fa-shield-halved"></i> 100% Free Support</span>
+          <span><i class="fa-solid fa-users"></i> For Every Citizen</span>
+        </div>
+      </div>
+
+      <div class="contact-hero-visual">
+        <div class="support-note">
+          <span>Your Queries</span>
+          <span>Our Support</span>
+        </div>
+
+        <div class="government-illustration">
+          <div class="india-flag">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <div class="building-dome"></div>
+          <div class="building-top"></div>
+
+          <div class="building-columns">
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+          </div>
+
+          <div class="building-base"></div>
+        </div>
+
+        <div class="hero-support-card">
+          <div class="support-icon">
+            <i class="fa-solid fa-headset"></i>
+          </div>
+          <div>
+            <strong>Helping Citizens</strong>
+            <small>Access Government Schemes Easily</small>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MAIN CONTACT CONTENT -->
+  <main class="contact-main">
+
+    <div class="contact-layout">
+
+      <!-- LEFT COLUMN -->
+      <div class="contact-left">
+
+        <!-- Contact Form -->
+        <section class="contact-panel contact-form-panel">
+          <div class="panel-accent"></div>
+
+          <h2>Send Us a Message</h2>
+          <p class="panel-subtitle">
+            Fill out the form below and we'll get back to you as soon as possible.
+          </p>
+
+          <form id="contactForm">
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="fullName">Full Name <span>*</span></label>
+                <div class="input-wrap">
+                  <i class="fa-regular fa-user"></i>
+                  <input type="text" id="fullName" name="fullName"
+                         placeholder="Enter your full name" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address <span>*</span></label>
+                <div class="input-wrap">
+                  <i class="fa-regular fa-envelope"></i>
+                  <input type="email" id="email" name="email"
+                         placeholder="Enter your email address" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="mobile">Mobile Number</label>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-mobile-screen"></i>
+                  <input type="tel" id="mobile" name="mobile"
+                         placeholder="Enter your mobile number">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject <span>*</span></label>
+                <div class="input-wrap select-wrap">
+                  <i class="fa-regular fa-file-lines"></i>
+                  <select id="subject" name="subject" required>
+                    <option value="">Select a subject</option>
+                    <option>Scheme Information</option>
+                    <option>Eligibility Help</option>
+                    <option>Technical Support</option>
+                    <option>Report Incorrect Information</option>
+                    <option>Suggest a Scheme</option>
+                    <option>Feedback</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group message-group">
+              <label for="message">Your Message <span>*</span></label>
+              <div class="input-wrap textarea-wrap">
+                <i class="fa-regular fa-message"></i>
+                <textarea id="message" name="message" maxlength="500"
+                          placeholder="Type your message here..." required></textarea>
+              </div>
+              <div class="character-count"><span id="charCount">0</span>/500</div>
+            </div>
+
+            <div class="file-upload">
+              <div class="file-icon">
+                <i class="fa-solid fa-paperclip"></i>
+              </div>
+              <div class="file-info">
+                <strong>Attach File (Optional)</strong>
+                <small>Upload documents, screenshots or relevant files (Max 5MB)</small>
+                <small id="fileName"></small>
+              </div>
+              <label class="file-button" for="attachment">Choose File</label>
+              <input type="file" id="attachment" hidden>
+            </div>
+
+            <button type="submit" class="send-message-btn">
+              Send Message <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <div id="formMessage" class="form-message"></div>
+          </form>
+        </section>
+
+        <!-- Office Information -->
+        <section class="contact-panel office-panel">
+          <div class="office-heading">
+            <div class="office-icon"><i class="fa-solid fa-building"></i></div>
+            <div>
+              <h3>Our Offices</h3>
+              <p>Visit our office or regional centers for in-person support.</p>
+            </div>
+          </div>
+
+          <div class="office-content">
+            <div class="office-placeholder">
+              <div class="office-building">
+                <i class="fa-solid fa-building-columns"></i>
+              </div>
+              <div class="office-label">
+                <strong>Ministry of Electronics & Information Technology</strong>
+                <small>Government of India</small>
+              </div>
+            </div>
+
+            <div class="office-details">
+              <p>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Electronics Niketan,<br>
+                6, CGO Complex, Lodhi Road<br>
+                New Delhi - 110003</span>
+              </p>
+
+              <p>
+                <i class="fa-solid fa-phone"></i>
+                <span>1800-123-4567</span>
+              </p>
+
+              <p>
+                <i class="fa-regular fa-clock"></i>
+                <span>Mon - Sat, 9:00 AM - 6:00 PM</span>
+              </p>
+
+              <p>
+                <i class="fa-regular fa-envelope"></i>
+                <span>support@schemes.gov.in</span>
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- RIGHT COLUMN -->
+      <div class="contact-right">
+
+        <!-- Contact Info Cards -->
+        <div class="contact-info-grid">
+
+          <div class="info-card info-phone">
+            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+            <h4>Call Us</h4>
+            <a href="tel:18001234567">1800-123-4567</a>
+            <small>(Toll Free)</small>
+            <div class="info-divider"></div>
+            <p>Mon - Sat, 9:00 AM - 6:00 PM</p>
+          </div>
+
+          <div class="info-card info-email">
+            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+            <h4>Email Us</h4>
+            <a href="mailto:support@schemes.gov.in">support@schemes.gov.in</a>
+            <div class="info-divider"></div>
+            <p>We usually respond within 24 hours.</p>
+          </div>
+
+          <div class="info-card info-visit">
+            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <h4>Visit Us</h4>
+            <strong>Ministry of Electronics & IT</strong>
+            <p>Government of India</p>
+            <div class="info-divider"></div>
+            <p>New Delhi - 110001</p>
+          </div>
+
+        </div>
+
+        <!-- FAQs -->
+        <section class="contact-panel faq-panel">
+          <div class="panel-accent"></div>
+
+          <div class="faq-heading">
+            <div>
+              <h2>Frequently Asked Questions</h2>
+              <p>Find quick answers to common queries. If you need more help, feel free to contact us.</p>
+            </div>
+            <a href="contact.html" class="faq-all">View All FAQs <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <div class="faq-list">
+
+            <details class="faq-item" open>
+              <summary>How can I find the right government scheme for me?</summary>
+              <div class="faq-answer">
+                You can use our automated Eligibility Checker tool located on the top navigation bar.
+                Enter basic details such as age, state of residence, category, and occupation to
+                get an instant filtered list of schemes tailored for you.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Is this platform free to use?</summary>
+              <div class="faq-answer">
+                Yes! Smart Government Scheme Finder is completely free to use.
+                You can explore schemes and check your eligibility without any charges.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Where is the information sourced from?</summary>
+              <div class="faq-answer">
+                We use official government portals and verified public information
+                to help citizens discover government schemes.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>How can I apply for a scheme?</summary>
+              <div class="faq-answer">
+                Open the scheme details and follow the Official Website link.
+                Applications are submitted through the relevant official government portal.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Can I suggest a new scheme to be added?</summary>
+              <div class="faq-answer">
+                Yes. Select "Suggest a Scheme" in the contact form subject
+                and send us the official scheme information or link.
+              </div>
+            </details>
+
+          </div>
+        </section>
+
+        <!-- Map -->
+        <section class="contact-panel map-panel">
+          <div class="map-heading">
+            <div class="map-icon"><i class="fa-solid fa-map"></i></div>
+            <div>
+              <strong>Find Us on Map</strong>
+              <small>Locate our office on Google Maps.</small>
+            </div>
+            <a href="https://maps.google.com/?q=Electronics+Niketan+New+Delhi"
+               target="_blank" rel="noopener" class="map-button">
+              Open in Google Maps
+            </a>
+          </div>
+
+          <div class="map-frame">
+            <iframe
+              title="Office location map"
+              src="https://maps.google.com/maps?q=Electronics%20Niketan%20New%20Delhi&t=&z=14&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </section>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="contact-footer">
+    <div class="footer-content">
+
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <i class="fa-solid fa-tree"></i>
+          <div>
+            <strong>Smart Government</strong>
+            <span>Scheme Finder</span>
+          </div>
+        </div>
+
+        <p>Empowering Citizens&nbsp; | &nbsp;Accessible Information&nbsp; | &nbsp;A Brighter India</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>QUICK LINKS</h4>
+        <a href="../index.html">Home</a>
+        <a href="schemes.html">Schemes</a>
+        <a href="categories.html">Categories</a>
+        <a href="eligibility.html">Eligibility Checker</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>ABOUT US</h4>
+        <a href="about.html">Our Mission</a>
+        <a href="about.html">Team</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>HELP & SUPPORT</h4>
+        <a href="contact.html">Contact Us</a>
+        <a href="#">FAQs</a>
+        <a href="#">Feedback</a>
+        <a href="#">Report an Issue</a>
+      </div>
+
+      <div class="footer-column footer-social">
+        <h4>FOLLOW US</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+
+        <div class="gov-brand">
+          <i class="fa-solid fa-landmark"></i>
+          <div>
+            <strong>Government of India</strong>
+            <small>Ministry of Electronics & IT</small>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © 2024 Smart Government Scheme Finder, Government of India. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="../js/navbar.js"></script>
+  <script src="../js/contact.js"></script>
+</body>
+</html>

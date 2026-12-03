@@ -1,5 +1,5 @@
-
 const SUPABASE_URL = "https://fmbkfjqyhbzzsrxjtuja.supabase.co";
+
 const SUPABASE_KEY = "sb_publishable_c6XWhqnlOw8FQYLdUa7v_A_Lk91drWB";
 
 const supabaseClient = window.supabase.createClient(
@@ -7,8 +7,10 @@ const supabaseClient = window.supabase.createClient(
     SUPABASE_KEY
 );
 
-console.log("Supabase connected successfully!");
-// Test Supabase connection
+window.supabaseClient = supabaseClient;
+
+console.log("Supabase initialized successfully!");
+
 async function testSupabaseConnection() {
     try {
         const response = await fetch(`${SUPABASE_URL}/auth/v1/health`, {
@@ -18,14 +20,13 @@ async function testSupabaseConnection() {
         });
 
         if (response.ok) {
-            console.log("✅ Supabase connection successful!");
+            console.log("Supabase connection successful!");
         } else {
-            console.error("❌ Supabase connection failed:", response.status);
+            console.error("Connection failed:", response.status);
         }
     } catch (error) {
-        console.error("❌ Connection error:", error);
+        console.error("Connection error:", error);
     }
 }
 
 testSupabaseConnection();
-window.supabaseClient = supabaseClient;

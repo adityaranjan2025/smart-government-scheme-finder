@@ -1,4 +1,3 @@
-
 document.addEventListener("DOMContentLoaded", () => {
     const searchInput = document.getElementById("categorySearch");
     const searchButton = document.getElementById("searchCategoryBtn");

@@ -1,10 +1,10 @@
-
 document.addEventListener("DOMContentLoaded", () => {
 
-    // Scheme search
+    // Scheme Search
     const searchForm = document.getElementById("schemeSearchForm");
     const searchInput = document.getElementById("schemeSearchInput");
 
+    // Search form
     if (searchForm && searchInput) {
         searchForm.addEventListener("submit", (event) => {
             event.preventDefault();
@@ -16,22 +16,22 @@ document.addEventListener("DOMContentLoaded", () => {
                 return;
             }
 
-            window.location.href = `schemes.html?q=${encodeURIComponent(query)}`;
+            window.location.href =
+                `html/schemes.html?q=${encodeURIComponent(query)}`;
         });
     }
 
-    // Popular search chips
+    // Popular search buttons
     const searchChips = document.querySelectorAll(".search-chip");
 
     searchChips.forEach((chip) => {
         chip.addEventListener("click", () => {
             const searchValue = chip.dataset.search;
 
-            if (searchInput) {
-                searchInput.value = searchValue;
-            }
+            if (!searchValue) return;
 
-            window.location.href = `schemes.html?q=${encodeURIComponent(searchValue)}`;
+            window.location.href =
+                `html/schemes.html?q=${encodeURIComponent(searchValue)}`;
         });
     });
 

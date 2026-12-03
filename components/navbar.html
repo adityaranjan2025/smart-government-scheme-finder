@@ -76,20 +76,29 @@
         </nav>
 
         <!-- Right Actions -->
-        <div class="sg-nav-actions">
+        <!-- Right Actions -->
+<div class="sg-nav-actions">
 
-            <button class="sg-search-btn" aria-label="Search">
-                <svg viewBox="0 0 24 24" fill="none">
-                    <circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.7"/>
-                    <path d="M16 16L21 21" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
-                </svg>
-            </button>
+    <!-- Logged Out -->
+    <div id="sgAuthButtons">
+        <a href="login.html" class="sg-login-btn" id="sgLoginBtn">
+            Login
+        </a>
 
-            <a href="login.html" class="sg-login-btn">Login</a>
+        <a href="signup.html" class="sg-signup-btn" id="sgSignupBtn">
+            Sign Up
+        </a>
+    </div>
 
-            <a href="signup.html" class="sg-signup-btn">Sign Up</a>
+    <!-- Logged In -->
+    <div id="sgUserArea" style="display:none;">
+        <span id="sgUserName"></span>
+        <button id="sgLogoutBtn" type="button">
+            Logout
+        </button>
+    </div>
 
-        </div>
+</div>
 
     </div>
 </header>

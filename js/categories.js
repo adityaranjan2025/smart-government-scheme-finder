@@ -13,7 +13,7 @@ document.addEventListener("DOMContentLoaded", () => {
         let visibleCount = 0;
 
         categoryCards.forEach(card => {
-            const categoryName = card.dataset.category.toLowerCase();
+const categoryName = (card.dataset.category || "").toLowerCase();
             const cardText = card.innerText.toLowerCase();
 
             const matched =
